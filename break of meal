@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title></title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+            background: #f4f4f4;
+            color: #333;
+        }
+
+        .hero {
+            width: 100%;
+            height: 300px;
+            background: url('https://images.unsplash.com/photo-1551218808-94e220e084d2') center/cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-size: 40px;
+            font-weight: 700;
+            text-shadow: 0 4px 10px rgba(0,0,0,0.6);
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .menu-category h2 {
+            font-size: 28px;
+            margin-bottom: 22px;
+            font-weight: 700;
+        }
+
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 14px;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+            overflow: hidden;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .card-info {
+            padding: 15px 20px;
+        }
+
+        .card-title {
+            font-size: 20px;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .price {
+            font-size: 18px;
+            font-weight: 700;
+            color: #e63946;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #111;
+            color: white;
+            margin-top: 50px;
+            font-size: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="hero">BREAK OF MEAL</div>
+
+    <div class="container">
+     <!-- SƏHƏR YEMƏYİ -->
+        <div class="menu-category">
+            <h2>🍳 SƏHƏR YEMƏYİ</h2>
+            <div class="menu-grid">
+             <div class="card">
+                    <img src="https://qebulol.az/wp-content/uploads/2025/07/12qa.webp
+" />
+                    <div class="card-info">
+                        <div class="card-title">Səhər yeməyi 
+                        1 nəfər,2 nəfər,3nəfər </div>
+                        <div class="price">22 AZN,40 AZN,58 AZN</div>
+                    </div>
+                </div>
+
+                
+
+            </div>
+        </div>
+
+        <!-- SUPLAR -->
+        <div class="menu-category">
+            <h2>🍲 SUPLAR</h2>
+            <div class="menu-grid">
+           
+
+                <div class="card">
+                    <img src="https://sun9-9.userapi.com/impg/NNtHRWduUmbuIzKZ6xi38x5cH9ySU_IGorbpSQ/sdnN6OjYohg.jpg?size=1280x853&quality=95&sign=23b1ca85f5275f1a1aaf8c96847c7fdb&c_uniq_tag=djJaqPEN8V34Q2Xgy6l0Y3Lno_gFiF7wEz01tRF-0Qk&type=album
+" />
+                    <div class="card-info">
+                        <div class="card-title">Pomidor supu</div>
+                        <div class="price">6 AZN</div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://i.ytimg.com/vi/4fmKTA55xl8/hqdefault.jpg" />
+                    <div class="card-info">
+                        <div class="card-title">Mərci supu</div>
+                        <div class="price">7 AZN</div>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://scdn.chibbis.ru/live/products/d843dc8ea123fde36942082e0a144cdc.jpeg
+" />
+                    <div class="card-info">
+                        <div class="card-title">Göbələk supu</div>
+                        <div class="price">8.7 AZN</div>
+                    </div>
+                </div>
+               
+                    
+
+            </div>
+        </div>
+        <!-- SALATLAR -->
+        <div class="menu-category">
+            <h2>🥗 SALATLAR</h2>
+            <div class="menu-grid">
+            
+            <div class="card">
+                    <img src="https://i.pinimg.com/736x/78/a8/70/78a870a2cfc7f6aee1afc5b77b4b116a.jpg
+" />
+                    <div class="card-info">
+                        <div class="card-title">Sezar salatı</div>
+                        <div class="price">12 AZN</div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://i.pinimg.com/originals/36/b2/75/36b2754e77d522b2044d5bc5e98c4173.jpg
+" />
+                    <div class="card-info">
+                        <div class="card-title">Tuna salatı</div>
+                        <div class="price">15 AZN</div>
+                    </div>
+                </div>
+                 <div class="card">
+                    <img src="https://i.ytimg.com/vi/KiU4UhZkAdE/maxresdefault.jpg" />
+                    <div class="card-info">
+                        <div class="card-title">Yunan salatı</div>
+                        <div class="price">14 AZN</div>
+                    </div>
+                </div>
+        <!-- PASTALAR   -->
+        <div class="menu-category">
+            <h2>🍝PASTALAR</h2>
+            <div class="menu-grid">
+            
+            <div class="card">
+                    <img src="https://udacha38.ru/wp-content/uploads/2025/09/bolognese-pasta-scaled-1.jpeg
+" />
+                    <div class="card-info">
+                        <div class="card-title">Spagetti Bolonez</div>
+                        <div class="price">17 AZN</div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://i.ytimg.com/vi/uX1_K5CY_1Y/maxresdefault.jpg
+" />
+                    <div class="card-info">
+                        <div class="card-title">Tomat souslu pasta</div>
+                        <div class="price">16 AZN</div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://i.pinimg.com/originals/3b/ce/49/3bce493feb5a737ae8cf58b9250942fa.jpg
+" />
+                    <div class="card-info">
+                        <div class="card-title">Fettuccine Alfredo</div>
+                        <div class="price">17 AZN</div>
+                    </div>
+
+            </div>
+        </div>
+
+        <!-- KABABLAR -->
+        <div class="menu-category">
+            <h2>🥓KABABLAR</h2>
+            <div class="menu-grid">
+
+                <div class="card">
+                    <img src="https://imageproxy.wolt.com/assets/6883513902a50c046d19fa8e" />
+                    <div class="card-info">
+                        <div class="card-title">Toyuq kabab</div>
+                        <div class="price">14 AZN</div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://i.ytimg.com/vi/Dc0b1_MunzI/maxresdefault.jpg" />
+                    <div class="card-info">
+                        <div class="card-title">Tikə kabab</div>
+                        <div class="price">18 AZN</div>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://avatars.mds.yandex.net/get-altay/13590061/2a00000192af1dd1196a9e940aca710764af/XXL_height" />
+                    <div class="card-info">
+                        <div class="card-title">Lülə kabab</div>
+                        <div class="price">15 AZN</div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+       
+
+        <!-- FAST FOOD -->
+        <div class="menu-category">
+            <h2>🍔 FAST FOOD</h2>
+            <div class="menu-grid">
+
+                <div class="card">
+                    <img src="https://trk7.ru/upload/iblock/3ab/pduan8cru9h9ub6bl4tcbznjggkw7pb1.jpg" />
+                    <div class="card-info">
+                        <div class="card-title">Burger set 2 nəfərlik</div>
+                        <div class="price">24.9 AZN</div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://media.zenfs.com/en/men_s_journal_718/45716781fdb39faadbaa784e2f42ee28" />
+                    <div class="card-info">
+                        <div class="card-title">Nuggets 10 ədəd</div>
+                        <div class="price">9 AZN</div>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://i.pinimg.com/originals/e1/b8/e0/e1b8e05fe3d59e56706b1af20e1ef792.jpg" />
+                    <div class="card-info">
+                        <div class="card-title">French fries</div>
+                        <div class="price">6 AZN</div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+    <!-- PİZZALAR -->
+        <div class="menu-category">
+            <h2>🍕PİZZALAR</h2>
+            <div class="menu-grid">
+
+                <div class="card">
+                    <img src="https://avatars.mds.yandex.net/get-altay/5587495/2a0000017c853ca76652a15b3eb6b166bf7f/XXL_height" />
+                    <div class="card-info">
+                        <div class="card-title">Sezar pizza</div>
+                        <div class="price">14.5  AZN</div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://imageproxy.wolt.com/menu/menu-images/shared/e4f1e486-2495-11ee-905c-b2a4cc10d570_margherita.jpg" />
+                    <div class="card-info">
+                        <div class="card-title">Marqarita pizza</div>
+                        <div class="price">15 AZN</div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+<!-- İÇKİLƏR -->
+        <div class="menu-category">
+            <h2>🥤 İçkilər</h2>
+            <div class="menu-grid">
+
+                <div class="card">
+                    <img src="https://www.shutterstock.com/image-photo/poznan-pol-aug-13-2019-600nw-2461604023.jpg" />
+                    <div class="card-info">
+                        <div class="card-title">Coca-Cola</div>
+                        <div class="price">5 AZN</div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://cdnuploads.aa.com.tr/uploads/Contents/2024/10/15/thumbs_b_c_d4f317ea4181a85daec64cf084a61fc4.jpg?v=111658" />
+                    <div class="card-info">
+                        <div class="card-title">Ayran</div>
+                        <div class="price">3 AZN</div>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://imageproxy.wolt.com/menu/menu-images/6645e50771a3739970880c42/d4fe7800-17ab-11ef-9b55-32a1538e623e_8.jpg" />
+                    <div class="card-info">
+                        <div class="card-title">Portağal şirəsi </div>
+                        <div class="price">4 AZN</div>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://i.lezzet.com.tr/images-xxlarge-secondary/cay-demlemenin-4-pratik-tuyosu-8016caa3-3959-43ab-9f99-4401559655b9.jpg" />
+                    <div class="card-info">
+                        <div class="card-title">Çay</div>
+                        <div class="price">3 AZN</div>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+
+    </div>
+    <!-- DESERT -->
+        <div class="menu-category">
+            <h2> 🍩DESERT</h2>
+            <div class="menu-grid">
+
+                <div class="card">
+                    <img src="https://i.ytimg.com/vi/B4RfWumx0hI/maxresdefault.jpg" />
+                    <div class="card-info">
+                        <div class="card-title">Kruasan choco</div>
+                        <div class="price">7 AZN</div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://i.pinimg.com/736x/64/84/b1/6484b19dd92fb3b1140e5e4dea46b69c.jpg" />
+                    <div class="card-info">
+                        <div class="card-title">Kruasan dondurmalı</div>
+                        <div class="price">9 AZN</div>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://i.pinimg.com/736x/33/9b/8d/339b8d783de21b795d94e70700e83dc5.jpg" />
+                    <div class="card-info">
+                        <div class="card-title">Kruasan meyvəli </div>
+                        <div class="price">9 AZN</div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+    <!-- kofe -->
+        <div class="menu-category">
+            <h2>☕KOFE</h2>
+            <div class="menu-grid">
+
+                <div class="card">
+                    <img src="https://s.yimg.com/ny/api/res/1.2/Ewf3zEn._wAL3ZylgKdTyw--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyNDI7aD02OTc7Y2Y9d2VicA--/https://media.zenfs.com/en/chowhound_739/6946253e94130c45b1ff0d0d0d4eabb9" />
+                    <div class="card-info">
+                        <div class="card-title">Cappuccino</div>
+                        <div class="price">8 AZN</div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://img.freepik.com/free-photo/view-3d-coffee-cup_23-2151083695.jpg?semt=ais_hybrid&w=740&q=80" />
+                    <div class="card-info">
+                        <div class="card-title">Latte</div>
+                        <div class="price">7 AZN</div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+    <footer>© 2025 Premium Restoran Menyusu</footer>
+
+</body>
+</html>
